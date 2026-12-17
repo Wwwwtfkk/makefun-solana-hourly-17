@@ -4,7 +4,7 @@
 Cross-sectional momentum, top-4 under the weight cap, with total exposure
 gated by universe breadth/median trend: mostly cash in broad downtrends,
 fully invested in the strongest names in uptrends. Long-only paper trading
-for bars-replay/v1; deterministic (no clock, no randomness).
+for bars-replay/v1; deterministic (no clock, no randomness). Traceability rewrite.
 """
 import json
 import math
